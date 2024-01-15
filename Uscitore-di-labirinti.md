@@ -1,0 +1,1 @@
+Il problema principale al momento è capire come c***o è orientato il robot rispetto ai muri del labirinto; sebbene questa misura sia di una banalità diabolica quando Brobot si muove in un corridoio, essa diventa un p***************o quando dovrà ruotare di mezzo giro per uscire da un vicolo cieco. 
