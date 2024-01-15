@@ -1,0 +1,1 @@
+Se sei arrivato fin qui per sbaglio puoi rimediare premendo il tasto POWER del tuo dispositivo.
